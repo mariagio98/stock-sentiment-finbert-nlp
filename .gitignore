@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.ipynb_checkpoints/
+.env
+kaggle.json
+*.csv
+!results/*.csv
+*.parquet
+*.pt
+*.pth
+*.h5
+*.zip
+.DS_Store
